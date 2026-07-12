@@ -1,0 +1,5 @@
+
+Car Number: Rj ch 4596
+Car Type: HATCHBACK
+Entry type: NORMAL
+Total Tax: 50
